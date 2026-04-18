@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Brand Project</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ..........................................header....................................................... -->
+
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <h1>Coffee</h1>
+            </div>
+
+            <!-- ................................Hamburger menu icon............................. -->
+
+            <span class="menu-icon" id="menu-icon">
+                <i class="fa-solid fa-bars"></i>
+            </span>
+
+            <!-- ................................cross icon for mobile............................. -->
+
+            <span class="cross-icon" id="cross-icon">
+                <i class="fa-solid fa-xmark"></i>
+            </span>
+
+            <!-- ..............................Navigation Links.................................... -->
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#coffee">Coffee</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ....................................Hero-Section................................... -->
+
+    <section id="home">
+        <div class="hero-content reveal">
+            <h1>Fresh & Delicious Coffee</h1>
+            <p>Start your day with the perfect cup of coffee made with love.</p>
+            <a href="#shop" class="btn">Order Now</a>
+        </div>
+    </section>
+
+    <!-- ..............................About Section................................. -->
+
+    <section id="about">
+        <h2 class="section-title">
+            About us
+        </h2>
+
+        <div class="about-content reveal">
+            <!-- product-1 -->
+             <div class="product-card reveal"
+             data-name="Espresso"
+             data-price="$8"
+             data-origin="Italy"
+             data-desc="Strong, bold and rich Italian coffee made from premium roasted beans."
+             data-img="Coffee-Assets/Product-1-.jpg">
+                
+             <img src="Coffee-Assets/Product-1-.jpg" alt="Espresso">
+             <h3>Espresso</h3>
+             <p class="short-desc">Strong and bold traditional Italian coffee.</p>
+             <button class="view-btn">View Coffee</button>
+             </div>
+
+             <!-- product-2 -->
+             <div class="product-card reveal"
+             data-name="Cappuccino"
+             data-price="$10"
+             data-origin="France"
+             data-desc="Creamy milk blended with fresh espresso creating smooth flavor."
+             data-img="Coffee-Assets/Product-2-.jpg">
+                
+             <img src="Coffee-Assets/Product-2-.jpg" alt="Cappuccino">
+             <h3>Cappuccino</h3>
+             <p class="short-desc">Smooth and creamy milk coffee blend.</p>
+             <button class="view-btn">View Coffee</button>
+             </div>
+
+              <!-- product-3 -->
+             <div class="product-card reveal"
+             data-name="Latte"
+             data-price="$9"
+             data-origin="Brazil"
+             data-desc="Steamed milk mixed with perfectly brewed Brazilian coffee."
+             data-img="Coffee-Assets/Product-3-.jpg">
+                
+             <img src="Coffee-Assets/Product-3-.jpg" alt="Latte">
+             <h3>Latte</h3>
+             <p class="short-desc">Soft and smooth milk experience.</p>
+             <button class="view-btn">View Coffee</button>
+             </div>
+             
+             <div class="about-row">
+                <div class="about-text">
+                    <h2>Why Choose Us?</h2>
+                    <p>We provide premium quality coffee made from carefully selected beans around the world. Every cup is crafted with passion.</p>
+                    <p>Relax, enjoy, and experience the true taste of premium coffee in our cozy environment.</p>
+                </div>
+
+                <!-- small products -->
+                 <div class="small-products">
+                    <!-- product-1 -->
+                    <div class="small-card reveal"
+                    data-name="Mocha"
+                    data-price="$11"
+                    data-origin="USA"
+                    data-desc="Chocolate flavored coffee blended with espresso."
+                    data-img="Coffee-Assets/Product-4-.jpg">
+
+                    <img src="Coffee-Assets/Product-4-.jpg" alt="Mocha">
+                    <h4>Mocha</h4>
+                    <button class="view-btn">View Coffee</button>
+
+                    </div>
+
+                     <!-- product-2 -->
+                    <div class="small-card reveal"
+                    data-name="Americano"
+                    data-price="$7"
+                    data-origin="Spain"
+                    data-desc="Espresso mixed with hot water."
+                    data-img="Coffee-Assets/Product-5-.jpg">
+
+                    <img src="Coffee-Assets/Product-5-.jpg" alt="Americano">
+                    <h4>Americano</h4>
+                    <button class="view-btn">View Coffee</button>
+
+                    </div>
+
+                     <!-- product-3 -->
+                    <div class="small-card reveal"
+                    data-name="Flat White"
+                    data-price="$9"
+                    data-origin="Australia"
+                    data-desc="Velvety milk combined with rich espresso."
+                    data-img="Coffee-Assets/Product-6-.jpg">
+
+                    <img src="Coffee-Assets/Product-6-.jpg" alt="Flat White">
+                    <h4>Flat White</h4>
+                    <button class="view-btn">View Coffee</button>
+
+                    </div>
+
+                     <!-- product-4 -->
+                    <div class="small-card reveal"
+                    data-name="Cold Brew"
+                    data-price="$12"
+                    data-origin="Colombia"
+                    data-desc="Slow brewed coffee with smooth rich flavor."
+                    data-img="Coffee-Assets/Product-7-.jpg">
+
+                    <img src="Coffee-Assets/Product-7-.jpg" alt="Cold Brew">
+                    <h4>Cold Brew</h4>
+                    <button class="view-btn">View Coffee</button>
+
+                    </div>
+                 </div>
+             </div>
+        </div>
+    </section>
+
+    <!-- Model -->
+     <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modalImg">
+            <h3 id="modalTitle"></h3>
+            <p id="modalPrice"></p>
+            <p id="modalOrigin"></p>
+            <p id="modalDesc"></p>
+        </div>
+     </div>
+
+     <!-- .............................coffee section................................................ -->
+
+     <section id="coffee">
+        <h2>Our Special Coffee</h2>
+
+        <div class="coffee-products">
+
+            <!-- product-1 -->
+             <div class="coffee-card reveal"
+             data-name="Espresso"
+             data-price="$6"
+             data-origin="Italy"
+             data-desc="Strong and bold espresso coffee."
+             data-img="Coffee-Assets/Product-8-.jpg">
+
+             <img src="Coffee-Assets/Product-8-.jpg" alt="Espresso">
+             <h4>Espresso</h4>
+             <p>Strong and bold coffee to kickstart your day.</p>
+             <div class="card-footer">
+                <span class="price">$6</span>
+                <button class="view-btn">View Coffee</button>
+             </div>
+
+             </div>
+
+             <!-- product-2 -->
+             <div class="coffee-card reveal"
+             data-name="Latte"
+             data-price="$8"
+             data-origin="France"
+             data-desc="Creamy milk latte with smooth espresso."
+             data-img="Coffee-Assets/Product-9-.jpg">
+
+             <img src="Coffee-Assets/Product-9-.jpg" alt="Latte">
+             <h4>Latte</h4>
+             <p>Creamy milk latte for a smooth coffee experience.</p>
+             <div class="card-footer">
+                <span class="price">$8</span>
+                <button class="view-btn">View Coffee</button>
+             </div>
+
+             </div>
+
+             <!-- product-3 -->
+             <div class="coffee-card reveal"
+             data-name="Cappuccino"
+             data-price="$7"
+             data-origin="Italy"
+             data-desc="Espresso with frothy milk foam."
+             data-img="Coffee-Assets/Product-10-.jpg">
+
+             <img src="Coffee-Assets/Product-10-.jpg" alt="Cappuccino">
+             <h4>Cappuccino</h4>
+             <p>Classic Cappuccino with rich aroma and foam.</p>
+             <div class="card-footer">
+                <span class="price">$7</span>
+                <button class="view-btn">View Coffee</button>
+             </div>
+
+             </div>
+
+             <!-- product-4 -->
+             <div class="coffee-card reveal"
+             data-name="Irish Coffee"
+             data-price="$11"
+             data-origin="Ireland"
+             data-desc="Coffee with a hint of Irish whiskey."
+             data-img="Coffee-Assets/Product-11-.jpg">
+
+             <img src="Coffee-Assets/Product-11-.jpg" alt="Irish Coffee">
+             <h4>Irish Coffee</h4>
+             <p>Warm Irish coffee with rich aroma and taste.</p>
+             <div class="card-footer">
+                <span class="price">$11</span>
+                <button class="view-btn">View Coffee</button>
+             </div>
+
+             </div>
+
+             <!-- product-5 -->
+             <div class="coffee-card reveal"
+             data-name="Mocha"
+             data-price="$9"
+             data-origin="USA"
+             data-desc="Chocolate flavored coffee blended with espresso."
+             data-img="Coffee-Assets/Product-12-.jpg">
+
+             <img src="Coffee-Assets/Product-12-.jpg" alt="Mocha">
+             <h4>Mocha</h4>
+             <p>Chocolate espresso delight for coffee lovers.</p>
+             <div class="card-footer">
+                <span class="price">$9</span>
+                <button class="view-btn">View Coffee</button>
+             </div>
+
+             </div>
+
+             <!-- product-6 -->
+             <div class="coffee-card reveal"
+             data-name="Americano"
+             data-price="$7"
+             data-origin="Spain"
+             data-desc="Espresso mixed with hot water."
+             data-img="Coffee-Assets/Product-13-.jpg">
+
+             <img src="Coffee-Assets/Product-13-.jpg" alt="Americano">
+             <h4>Americano</h4>
+             <p>Classic americano with smooth espresso taste.</p>
+             <div class="card-footer">
+                <span class="price">$7</span>
+                <button class="view-btn">View Coffee</button>
+             </div>
+
+             </div>
+
+             <!-- product-7 -->
+             <div class="coffee-card reveal"
+             data-name="Flat White"
+             data-price="$9"
+             data-origin="Australia"
+             data-desc="Velvety milk combined with rich espresso."
+             data-img="Coffee-Assets/Product-14-.jpg">
+
+             <img src="Coffee-Assets/Product-14-.jpg" alt="Flat White">
+             <h4>Flat White</h4>
+             <p>Smooth and creamy flat white coffee.</p>
+             <div class="card-footer">
+                <span class="price">$9</span>
+                <button class="view-btn">View Coffee</button>
+             </div>
+
+             </div>
+
+             <!-- product-8 -->
+             <div class="coffee-card reveal"
+             data-name="Cold Brew"
+             data-price="$12"
+             data-origin="Colombia"
+             data-desc="Smooth cold coffee brewed slowly for rich flavor."
+             data-img="Coffee-Assets/Product-15-.jpg">
+
+             <img src="Coffee-Assets/Product-15-.jpg" alt="Cold Brew">
+             <h4>Cold Brew</h4>
+             <p>Refreshing cold brewed coffee with rich flavor.</p>
+             <div class="card-footer">
+                <span class="price">$12</span>
+                <button class="view-btn">View Coffee</button>
+             </div>
+
+             </div>
+        </div>
+     </section>
+
+     <!-- ...................................Shop section............................. -->
+
+     <section class="order-section" id="shop">
+        <h2>Freshly Brewed Coffee</h2>
+        <p class="order-subtitle">Enjoy our Premium coffee selection made from the finest beans, brewed fresh to give you the perfect taste.</p>
+
+        <div class="order-container">
+
+            <!-- product-1 -->
+             <div class="order-item reveal"
+             data-img="Coffee-Assets/Product-16-.jpg">
+                <img src="Coffee-Assets/Product-16-.jpg" alt="Latte">
+                <div class="order-content">
+                    <h4>Classic Espresso</h4>
+                    <p>Strong, bold and full-bodied flavor for true coffee lovers.</p>
+                    <div class="order-footer">
+                        <span>$10</span>
+                        <button class="view-btn">Order Now</button>
+                    </div>
+                </div>
+             </div>
+
+             <!-- product-2 -->
+             <div class="order-item reveal"
+             data-img="Coffee-Assets/Product-17-.jpg">
+                <img src="Coffee-Assets/Product-17-.jpg" alt="Latte">
+                <div class="order-content">
+                    <h4>Creamy Latte</h4>
+                    <p>Smooth espresso blended with steamed milk and soft foam.</p>
+                    <div class="order-footer">
+                        <span>$12</span>
+                        <button class="view-btn">Order Now</button>
+                    </div>
+                </div>
+             </div>
+
+             <!-- product-3 -->
+             <div class="order-item reveal"
+             data-img="Coffee-Assets/Product-18-.jpg">
+                <img src="Coffee-Assets/Product-18-.jpg" alt="Cappuccino">
+                <div class="order-content">
+                    <h4>Italian Cappuccino</h4>
+                    <p>A perfect balance of espresso, milk and rich foam.</p>
+                    <div class="order-footer">
+                        <span>$11</span>
+                        <button class="view-btn">Order Now</button>
+                    </div>
+                </div>
+             </div>
+
+             <!-- product-4 -->
+             <div class="order-item reveal"
+             data-img="Coffee-Assets/Product-19-.jpg">
+                <img src="Coffee-Assets/Product-19-.jpg" alt="Mocha">
+                <div class="order-content">
+                    <h4>Chocolate Mocha</h4>
+                    <p>Delicious mix of Chocolate, espresso and creamy milk.</p>
+                    <div class="order-footer">
+                        <span>$14</span>
+                        <button class="view-btn">Order Now</button>
+                    </div>
+                </div>
+             </div>
+
+             <!-- product-5 -->
+             <div class="order-item reveal"
+             data-img="Coffee-Assets/Product-20-.jpg">
+                <img src="Coffee-Assets/Product-20-.jpg" alt="Americano">
+                <div class="order-content">
+                    <h4>Hot Americano</h4>
+                    <p>Rich espresso diluted with hot water for smooth taste.</p>
+                    <div class="order-footer">
+                        <span>$9</span>
+                        <button class="view-btn">Order Now</button>
+                    </div>
+                </div>
+             </div>
+
+             <!-- product-6 -->
+             <div class="order-item reveal"
+             data-img="Coffee-Assets/Product-21-.jpg">
+                <img src="Coffee-Assets/Product-21-.jpg" alt="Cold Brew">
+                <div class="order-content">
+                    <h4>Cold Brew</h4>
+                    <p>Slow-steeped coffee served chilled and refreshing.</p>
+                    <div class="order-footer">
+                        <span>$13</span>
+                        <button class="view-btn">Order Now</button>
+                    </div>
+                </div>
+             </div>
+        </div>
+
+        <div class="order-total-box">
+            Total Items: <span
+            id="total-items">0</span> |
+            Total Price: $<span
+            id="total-price">0</span>
+        </div>
+
+     </section>
+
+     <!-- .......................................contact section................................. -->
+
+     <section class="contact" id="contact">
+        <h2 class="contact-title">Contact</h2>
+        <p class="contact-desc">Have questions about our coffee or orders? Reach out to us using the form or explore our links.</p>
+        
+        <div class="contact-wrapper">
+
+            <div class="contact-info">
+
+                <h3>Quick Links</h3>
+                <ul class="links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/frontendlab43?igsh=MzRqdGRmcXIwd2w=" target="_blank" class="icon" id="instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/share/1CCtzd3jns/" target="_blank" class="icon" id="facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/@FrontendLab11" target="_blank" class="icon" id="youtube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- contact form -->
+             <div class="contact-form">
+                <form action="contact-form">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+             </div>
+        </div>
+     </section>
+
+     <!-- copyright -->
+      <div class="copyright">
+        <p>&copy; <span id="Year"></span>
+        CoffeeShop. All Rights Reserved.</p>
+      </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
